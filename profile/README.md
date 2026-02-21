@@ -27,27 +27,38 @@ Technical and organizational documentation repositories.
 
 ### Code Repositories
 
-5. **[eaiger-infrastructure-automation](../eaiger-infrastructure-automation)**
+1. **[eaiger-infrastructure-automation](../eaiger-infrastructure-automation)**
    - Infrastructure automation scripts
    - Python, Terraform/OpenTofu, CI/CD
    - **Users**: Platform Team (execute), others (read)
 
+### Shared Configuration
+
+1. **[eaiger-claude-config](../eaiger-claude-config)**
+   - Shared Claude Code skills and commands for all Eaiger repositories
+   - Cloned as `.claude/` at the workspace root; auto-available in all sessions
+   - **Users**: All teams (consume), Engineering (maintain)
+
 ## Navigation
 
 **For Product Teams:**
+
 - Start with [Product Development Standards](../eaiger-product-development-standards)
 - Reference [Governance](../eaiger-governance) for ADRs
 
 **For Security Team:**
+
 - Workspace: [Security & Compliance](../eaiger-security-compliance)
 - Maintain: [Product Development Standards](../eaiger-product-development-standards) (security content)
 - Review: [Governance](../eaiger-governance) (all ADRs)
 
 **For C-Grades:**
+
 - Overview: [Governance](../eaiger-governance)
 - Security status: [Security & Compliance](../eaiger-security-compliance)
 - Operations: [Business Operations](../eaiger-business-operations)
 
 **For Platform Team:**
+
 - Execute: [Infrastructure Automation](../eaiger-infrastructure-automation)
 - Reference: [Product Development Standards](../eaiger-product-development-standards)
