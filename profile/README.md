@@ -39,6 +39,32 @@ Technical and organizational documentation repositories.
    - Cloned as `.claude/` at the workspace root; auto-available in all sessions
    - **Users**: All teams (consume), Engineering (maintain)
 
+## Getting Started
+
+To work across Eaiger repositories, clone them into a shared workspace directory and set up
+the shared Claude Code configuration:
+
+```bash
+mkdir -p ~/Eaiger-Ent
+cd ~/Eaiger-Ent
+
+# Clone the shared Claude Code skills and commands
+git clone git@github.com:Eaiger-Ent/eaiger-claude-config.git .claude
+
+# Clone the repositories you need
+git clone git@github.com:Eaiger-Ent/eaiger-governance.git
+git clone git@github.com:Eaiger-Ent/eaiger-product-development-standards.git
+git clone git@github.com:Eaiger-Ent/eaiger-security-compliance.git
+git clone git@github.com:Eaiger-Ent/eaiger-business-operations.git
+git clone git@github.com:Eaiger-Ent/eaiger-infrastructure-automation.git
+```
+
+Open `~/Eaiger-Ent/` as your workspace root in Claude Code. All skills and slash commands
+(e.g. `/adr:new`, `/development:commit`) are immediately available across every repository.
+
+See [eaiger-claude-config](https://github.com/Eaiger-Ent/eaiger-claude-config) for the full
+list of available skills and commands.
+
 ## Navigation
 
 **For Product Teams:**
